@@ -422,5 +422,29 @@ FodyWeavers.xsd
 *.msm
 *.msp
 
+# Threadline - local application data and privacy
+/artifacts/
+/data/
+/backups/
+/screenshots/
+/exports/
+
+**/scratchpad.json*
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.bak
+*.tmp
+*.log
+
+# Credentials and private keys
+.env
+.env.*
+*.pfx
+*.p12
+*.key
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
